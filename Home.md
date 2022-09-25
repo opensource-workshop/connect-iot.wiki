@@ -4,7 +4,7 @@ Connect-IoTにはサーバ側システムとクライアント側システムが
 ## Connect-IoTイメージ
 <img src="https://user-images.githubusercontent.com/3079435/192122835-b675077a-2acb-43b9-b73f-0c3e7c8786c6.png" width="800" alt="Connect-IoT概要" />
 
-## Connect-CMSでできること
+## Connect-IoTでできること
 二酸化炭素センサーを使った場合は、部屋の換気状況を確認することができます。  
 温湿度センサーを使った場合は、部屋の快適度合いを見ることができます。  
 温湿度の計測結果と植物の成長記録を合わせてみることで、新しい発見をすることができるかも知れません。  
